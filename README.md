@@ -63,10 +63,6 @@ python test_local.py  # (mock GCS)
 - `pipeline/`: Bronze/Silver/Gold agents
 - `requirements.txt`: pandas, google-cloud-storage
 
-## 📥 Releases &amp; Downloads
-
-Download release artifacts, sample data, and additional resources from the [latest releases](https://github.com/pedapallisuresh/GCP-ADK-Clean-Pipeline/releases).
-
 ## 🔧 Customization
 Edit agents in `pipeline/*.py` for domain logic.
 

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# GCP
+*.tfstate
+*.tfstate.backup
+.env
+service-account.json
+gcloud_cred.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Data
+*.csv
+*.jsonl
+data/
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+htmlcov/
+.coverage
